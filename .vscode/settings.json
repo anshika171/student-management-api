@@ -1,0 +1,6 @@
+{
+    "csharp-dev-tools.debug.programArguments": "Enter",
+    "csharp-dev-tools.roslyn.projectOrSolutionFiles": [
+        "/Users/anshikasingh/StudentApi/StudentApi.sln"
+    ]
+}
